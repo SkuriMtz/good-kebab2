@@ -1,1 +1,3 @@
 __pycache__/
+# Hand-in zip contains the private ML4K API key: never commit it
+*.zip
